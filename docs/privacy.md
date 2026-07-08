@@ -5,7 +5,7 @@ title: EvoFall Privacy Policy
 # EvoFall — Privacy Policy
 
 **App:** EvoFall (`com.akdev.evolutiongame`)  
-**Developer:** Andy (individual developer)  
+**Developer:** Andreas Kahres (individual developer)  
 **Last updated:** 30 June 2026
 
 ---
