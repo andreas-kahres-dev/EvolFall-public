@@ -20,7 +20,7 @@ This policy explains what the app stores locally, which permissions it uses, and
 
 ### 2. Controller / contact
 
-**Data controller:** Andy  
+**Data controller:** Andreas Kahres  
 **Email:** info@draussenbande.de
 
 For privacy-related questions, contact us at the email above.
@@ -102,7 +102,7 @@ Diese Erklärung beschreibt, welche Daten lokal gespeichert werden, welche Berec
 
 ### 2. Verantwortlicher / Kontakt
 
-**Verantwortlicher:** Andy  
+**Verantwortlicher:** Andreas Kahres  
 **E-Mail:** info@draussenbande.de
 
 Bei Fragen zum Datenschutz wenden Sie sich an die obige E-Mail-Adresse.

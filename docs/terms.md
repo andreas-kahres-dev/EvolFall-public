@@ -5,7 +5,7 @@ title: EvoFall Terms of Service
 # EvoFall — Terms of Service
 
 **App:** EvoFall (`com.akdev.evolutiongame`)  
-**Developer:** Andy (individual developer)  
+**Developer:** Andreas Kahres (individual developer)  
 **Last updated:** 30 June 2026
 
 ---
@@ -16,7 +16,7 @@ title: EvoFall Terms of Service
 
 By downloading, installing, or using EvoFall (“the App”), you agree to these Terms of Service (“Terms”). If you do not agree, do not use the App.
 
-The App is provided by Andy (“we”, “us”). Contact: info@draussenbande.de
+The App is provided by Andreas Kahres (“we”, “us”). Contact: info@draussenbande.de
 
 ### 2. The App
 
@@ -86,7 +86,7 @@ Questions about these Terms: info@draussenbande.de
 
 Mit Download, Installation oder Nutzung von EvoFall („die App“) akzeptieren Sie diese Nutzungsbedingungen („Bedingungen“). Wenn Sie nicht einverstanden sind, nutzen Sie die App nicht.
 
-Anbieter: Andy („wir“). Kontakt: info@draussenbande.de
+Anbieter: Andreas Kahres („wir“). Kontakt: info@draussenbande.de
 
 ### 2. Die App
 
